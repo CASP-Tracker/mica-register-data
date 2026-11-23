@@ -13,7 +13,7 @@
 //   - `leadDays`: how many days our fix was public (first commit of the data
 //     repository that carries it) before ESMA's own file stopped carrying the
 //     defect, as a range, because ESMA's fix is only known to fall between two
-//     of our downloads.
+//     of our downloads. Only a lead of at least one day counts as "ahead".
 //   - the lists of entities for entries that cover a changing set of rows
 //     (`listFromCheck`, e.g. every LEI that fails its check digits today).
 // It also cross-checks the overrides in scripts/clean-data.mjs and
@@ -142,7 +142,12 @@ const items = curated.items.map((e) => {
   if (e.publicSince && e.esmaFixed) {
     const min = day(e.esmaFixed.after) - day(e.publicSince.date);
     const max = day(e.esmaFixed.by) - day(e.publicSince.date);
-    if (min >= 0) {
+    // Counted as ahead of ESMA only when our download dates PROVE a lead: our
+    // fix must be public before the day of the last download that still had the
+    // defect. When both fall on the same day (ILIRIKA, 2026-11-18) the provable
+    // lead is 0 days, and "between 0 and N days earlier" would contradict
+    // "earlier" (user decision 2026-11-23). Such an entry still shows both dates.
+    if (min > 0) {
       aheadOfEsma = true;
       leadDays = { min, max };
     }

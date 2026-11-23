@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-23T06:54:21.097Z",
+  "generatedAt": "2026-11-23T07:17:46.415Z",
   "lastChanged": "2026-11-23",
   "about": "Defects CASP Tracker found in ESMA's MiCA register files, with the evidence, the date our fix became public in the data repository, and whether ESMA has since corrected its own file. `status` is recomputed against the current ESMA files on every build. `leadDays` is how long our fix was public before ESMA's file stopped carrying the defect, as a range between two of our downloads.",
   "kinds": {
@@ -282,7 +282,12 @@
         "commit": "04cc1b3",
         "url": "https://github.com/CASP-Tracker/mica-register-data/commit/04cc1b3"
       },
-      "esmaFixed": null,
+      "esmaFixed": {
+        "after": "2026-11-18",
+        "by": "2026-11-23",
+        "commit": "24e1eeb",
+        "url": "https://github.com/CASP-Tracker/mica-register-data/commit/24e1eeb"
+      },
       "override": "KEPT_ROWS_BY_LEI in scripts/clean-data.mjs",
       "note": "ATVP's own website answered our requests with a bot check on 18 November 2026, so the second source is the French regulator's list of passported providers. Our data repository followed ESMA's file for a short time that evening (commit 9a8c0ae) before the row was restored. The site never dropped it.",
       "check": {
