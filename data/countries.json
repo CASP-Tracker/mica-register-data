@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-18T19:46:59.941Z",
-  "lastChanged": "2026-11-18",
+  "generatedAt": "2026-11-23T06:54:21.601Z",
+  "lastChanged": "2026-11-23",
   "source": {
     "casps": "https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv",
     "ncasps": "https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv",
@@ -21,7 +21,7 @@
   "totals": {
     "count": 406,
     "sourceRows": 409,
-    "keptRows": 1,
+    "keptRows": 0,
     "lastDataUpdate": "2026-11-18",
     "states": 30,
     "countriesWith": 28,
@@ -30,7 +30,7 @@
       "RO"
     ],
     "regulators": 30,
-    "futureDated": 4,
+    "futureDated": 3,
     "exchanges": 202,
     "banks": 102
   },
@@ -58,9 +58,9 @@
       "medianMarkets": 1,
       "homeOnly": 109,
       "first": "2025-01-17",
-      "latest": "2026-11-18",
-      "future": 4,
-      "last12mo": 99,
+      "latest": "2026-11-19",
+      "future": 3,
+      "last12mo": 100,
       "regulators": [
         {
           "full": "Federal Financial Supervisory Authority (BaFin)",

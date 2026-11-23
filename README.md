@@ -2,7 +2,7 @@
 
 Cleaned, machine-readable datasets from the European Securities and Markets Authority (ESMA) interim registers under the EU's **MiCA** regulation (Markets in Crypto-Assets, Regulation (EU) 2023/1114). Maintained by [CASP Tracker](https://casptracker.eu), a searchable directory of MiCA-licensed crypto-asset service providers.
 
-- Last verified against the live ESMA source: **2026-11-18**
+- Last verified against the live ESMA source: **2026-11-23**
 - Newest record date inside the CASP register: **2026-11-18**
 
 ## Datasets

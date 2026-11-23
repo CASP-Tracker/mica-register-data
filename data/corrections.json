@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-18T19:48:41.946Z",
-  "lastChanged": "2026-11-18",
+  "generatedAt": "2026-11-23T06:54:21.097Z",
+  "lastChanged": "2026-11-23",
   "about": "Defects CASP Tracker found in ESMA's MiCA register files, with the evidence, the date our fix became public in the data repository, and whether ESMA has since corrected its own file. `status` is recomputed against the current ESMA files on every build. `leadDays` is how long our fix was public before ESMA's file stopped carrying the defect, as a range between two of our downloads.",
   "kinds": {
     "corrected": "A value we publish differs from ESMA's file, backed by a second, named source.",
@@ -27,8 +27,8 @@
     "corrected": 8,
     "repaired": 7,
     "flagged": 7,
-    "open": 14,
-    "fixedByEsma": 8,
+    "open": 13,
+    "fixedByEsma": 9,
     "fixedByUsFirst": 5,
     "leadDaysMin": 4,
     "leadDaysMax": 102
@@ -290,7 +290,7 @@
         "absent": "529900OSVFQK3XISEQ85"
       },
       "count": 2,
-      "status": "open",
+      "status": "fixed-by-esma",
       "aheadOfEsma": false,
       "leadDays": null
     },
