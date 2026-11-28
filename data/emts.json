@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-12T08:18:58.244Z",
-  "lastChanged": "2026-11-12",
+  "generatedAt": "2026-11-28T15:06:58.306Z",
+  "lastChanged": "2026-11-28",
   "source": "https://www.esma.europa.eu/sites/default/files/2024-12/EMTWP.csv",
   "note": "Issuers of e-money tokens (EMT) under MiCA Title IV, merged from ESMA's interim register of EMT white papers (one source row per white paper). Tickers come from the hand-verified TOKENS_BY_LEI map in scripts/clean-token-issuers.mjs, not from the source file.",
   "attribution": {
@@ -98,7 +98,7 @@
       },
       "entityAuthDate": "2024-07-01",
       "firstWpDate": "2024-07-01",
-      "lastUpdate": "2026-09-15",
+      "lastUpdate": "2026-11-13",
       "whitepapers": [
         {
           "url": "https://www.circle.com/fr/legal/mica-eurc-whitepaper",
@@ -112,10 +112,15 @@
         }
       ],
       "dti": [
-        "FJM594L0V",
+        "CFNRB0HTD",
+        "8K83WVJ1T",
         "T1J8XQBSD",
+        "KMQM5KCQP",
+        "FJM594L0V",
+        "ZKVM4CD31",
         "FZQ4WZNHC",
         "FMXXP963M",
+        "X12LK0QH6",
         "M8G59S1ZR",
         "6BGZTT6GF",
         "4ZSZS1F4F",
@@ -151,7 +156,12 @@
         "GGMLHMDVQ",
         "6TNZQDKZK",
         "DWCZ3239L",
-        "9F3G4V14R"
+        "9F3G4V14R",
+        "DRWQ6LCDD",
+        "WSZT2TF68",
+        "CPL3P8BXX",
+        "94LB7WBTF",
+        "QNC3SVBLF"
       ],
       "dtiFfg": [
         "13XTMPZT3",
