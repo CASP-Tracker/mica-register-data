@@ -204,6 +204,11 @@ const DATE_FIX_BY_LEI = {
   "815600DCB0E8882D2314": { authDate: ["10-Jun", "10/06/2026"] }, // RIV-Digital
   "894500I5LYET12OFII30": { authDate: ["08-Oct", "08/10/2026"] }, // YouHodler Italy
   "815600F1E30AAB016171": { authDate: ["30-Jun", "30/06/2026"] }, // Young Platform
+  // ESMA (2026-11-27 file) lists VR-Bank Ismaning Hallbergmoos Neufahrn eG with
+  // authorisation date 25/11/2026 and record stamp 25/11/2025: same day and month,
+  // a year earlier, for a bank that no earlier ESMA file lists (not in the file of
+  // 2026-11-20). A record cannot predate the entry, so the year is a typo.
+  "529900TW43QJ0F6TWD45": { lastUpdate: ["25/11/2025", "25/11/2026"] },
 };
 const dateFixesApplied = [];
 function fixDate(lei, field, name, parsedDate) {

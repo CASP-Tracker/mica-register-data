@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T15:06:59.382Z",
+  "generatedAt": "2026-11-28T15:17:01.549Z",
   "lastChanged": "2026-11-28",
   "source": {
     "casps": "https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv",
@@ -22,7 +22,7 @@
     "count": 412,
     "sourceRows": 415,
     "keptRows": 0,
-    "lastDataUpdate": "2026-11-24",
+    "lastDataUpdate": "2026-11-25",
     "states": 30,
     "countriesWith": 28,
     "zeroStates": [
@@ -60,7 +60,7 @@
       "first": "2025-01-17",
       "latest": "2026-11-25",
       "future": 2,
-      "last12mo": 104,
+      "last12mo": 102,
       "regulators": [
         {
           "full": "Federal Financial Supervisory Authority (BaFin)",
@@ -204,7 +204,7 @@
       "first": "2025-01-27",
       "latest": "2026-10-02",
       "future": 0,
-      "last12mo": 15,
+      "last12mo": 14,
       "regulators": [
         {
           "full": "Malta Financial Services Authority (MFSA)",

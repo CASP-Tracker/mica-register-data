@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T15:09:59.982Z",
+  "generatedAt": "2026-11-28T15:16:57.318Z",
   "lastChanged": "2026-11-28",
   "source": "https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica",
   "attribution": {
@@ -12,7 +12,7 @@
     "terms": "https://casptracker.eu/llms.txt",
     "repository": "https://github.com/CASP-Tracker/mica-register-data"
   },
-  "lastDataUpdate": "2026-11-24",
+  "lastDataUpdate": "2026-11-25",
   "sourceRows": 415,
   "keptRows": 0,
   "count": 412,
@@ -18087,8 +18087,8 @@
       "authDateRaw": "25/11/2026",
       "endDate": null,
       "comments": "",
-      "lastUpdate": "2025-11-25",
-      "lastUpdateRaw": "25/11/2025",
+      "lastUpdate": "2026-11-25",
+      "lastUpdateRaw": "25/11/2026",
       "companyRegisterNumber": "GnR 1451",
       "companyRegisterName": "Commercial Register (Handelsregister)",
       "companyRegisterCountry": "DE",
