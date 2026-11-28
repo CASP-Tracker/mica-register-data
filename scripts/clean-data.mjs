@@ -141,6 +141,10 @@ const NAME_BY_LEI = {
   // WEB3 Technology B.V., RGLTD Cashify" for WEB3 Technology B.V., so the last two
   // brands leaked into this row in ESMA's file. Drop the override once ESMA fixes it.
   "894500CUU8Y0ZBG8DX95": "Webull",
+  // Uphold Digital Assets Europe, Unipessoal Lda: since ESMA's file of 2026-11-27
+  // the commercial name lists four brands on four lines ("UDAE / Uphold / Uphold
+  // Portugal / Uphold Europe"). A list, not an error, same case as Change above.
+  "254900QWGNL1STBZDC19": "Uphold",
 };
 
 // Brand / "also known as" info for entities that hold the ESMA-registered CASP

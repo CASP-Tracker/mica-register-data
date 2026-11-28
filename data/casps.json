@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T15:08:25.021Z",
+  "generatedAt": "2026-11-28T15:09:59.982Z",
   "lastChanged": "2026-11-28",
   "source": "https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica",
   "attribution": {
@@ -16180,8 +16180,45 @@
       "ctId": "CT-0BJZPP3"
     },
     {
-      "slug": "udae-uphold-uphold-portugal-uphold-europe",
-      "name": "UDAE Uphold Uphold Portugal Uphold Europe",
+      "slug": "unlimit-crypto-ltd-ex-stable-defi-ltd",
+      "name": "Unlimit Crypto Ltd (ex Stable Defi Ltd)",
+      "legalName": "Unlimit Crypto Ltd",
+      "authority": "Cyprus Securities and Exchange Commission (CySEC)",
+      "homeState": "CY",
+      "lei": "894500FFZOA2AVGYOA88",
+      "leiCountry": "",
+      "address": "125 Georgiou Griva Digeni, Limassol 3101, Cyprus.",
+      "website": "www.crypto.unlimit.com",
+      "websiteHref": "https://www.crypto.unlimit.com",
+      "services": [
+        "a",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "j"
+      ],
+      "countries": [
+        "CY"
+      ],
+      "authDate": "2026-06-29",
+      "authDateRaw": "29/06/2026",
+      "endDate": null,
+      "comments": "",
+      "lastUpdate": "2026-07-15",
+      "lastUpdateRaw": "15/07/2026",
+      "companyRegisterNumber": "ΗΕ437355",
+      "companyRegisterName": "Companies Section",
+      "companyRegisterCountry": "CY",
+      "ncaNumberStatus": "register",
+      "ncaNumber": null,
+      "ncaNumberLabel": null,
+      "ctId": "CT-0MWG6L2"
+    },
+    {
+      "slug": "uphold",
+      "name": "Uphold",
       "legalName": "Uphold Digital Assets Europe, Unipessoal Lda",
       "authority": "Banco de Portugal",
       "homeState": "PT",
@@ -16240,44 +16277,7 @@
       "ncaNumberStatus": "none",
       "ncaNumber": null,
       "ncaNumberLabel": null,
-      "ctId": "CT-1D5XCH9"
-    },
-    {
-      "slug": "unlimit-crypto-ltd-ex-stable-defi-ltd",
-      "name": "Unlimit Crypto Ltd (ex Stable Defi Ltd)",
-      "legalName": "Unlimit Crypto Ltd",
-      "authority": "Cyprus Securities and Exchange Commission (CySEC)",
-      "homeState": "CY",
-      "lei": "894500FFZOA2AVGYOA88",
-      "leiCountry": "",
-      "address": "125 Georgiou Griva Digeni, Limassol 3101, Cyprus.",
-      "website": "www.crypto.unlimit.com",
-      "websiteHref": "https://www.crypto.unlimit.com",
-      "services": [
-        "a",
-        "c",
-        "d",
-        "e",
-        "f",
-        "g",
-        "j"
-      ],
-      "countries": [
-        "CY"
-      ],
-      "authDate": "2026-06-29",
-      "authDateRaw": "29/06/2026",
-      "endDate": null,
-      "comments": "",
-      "lastUpdate": "2026-07-15",
-      "lastUpdateRaw": "15/07/2026",
-      "companyRegisterNumber": "ΗΕ437355",
-      "companyRegisterName": "Companies Section",
-      "companyRegisterCountry": "CY",
-      "ncaNumberStatus": "register",
-      "ncaNumber": null,
-      "ncaNumberLabel": null,
-      "ctId": "CT-0MWG6L2"
+      "ctId": "CT-1JQ1FM5"
     },
     {
       "slug": "v-bank-ag",
