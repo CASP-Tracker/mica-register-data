@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-28T15:09:05.764Z",
-  "lastChanged": "2026-11-23",
+  "generatedAt": "2026-11-28T15:17:27.305Z",
+  "lastChanged": "2026-11-28",
   "about": "Defects CASP Tracker found in ESMA's MiCA register files, with the evidence, the date our fix became public in the data repository, and whether ESMA has since corrected its own file. `status` is recomputed against the current ESMA files on every build. `leadDays` is how long our fix was public before ESMA's file stopped carrying the defect, as a range between two of our downloads.",
   "kinds": {
     "corrected": "A value we publish differs from ESMA's file, backed by a second, named source.",
@@ -23,17 +23,17 @@
     "repository": "https://github.com/CASP-Tracker/mica-register-data"
   },
   "summary": {
-    "total": 22,
-    "corrected": 8,
+    "total": 23,
+    "corrected": 9,
     "repaired": 7,
     "flagged": 7,
-    "open": 13,
+    "open": 14,
     "fixedByEsma": 9,
     "fixedByUsFirst": 5,
     "leadDaysMin": 4,
     "leadDaysMax": 102
   },
-  "count": 22,
+  "count": 23,
   "items": [
     {
       "id": "ari10-lei",
@@ -296,6 +296,54 @@
       },
       "count": 2,
       "status": "fixed-by-esma",
+      "aheadOfEsma": false,
+      "leadDays": null
+    },
+    {
+      "id": "vrbank-ismaning-record-date",
+      "kind": "corrected",
+      "title": "VR-Bank Ismaning's record date a year before its own entry",
+      "register": "CASPS",
+      "field": "Record date",
+      "entities": [
+        "VR-Bank Ismaning Hallbergmoos Neufahrn eG"
+      ],
+      "leis": [
+        "529900TW43QJ0F6TWD45"
+      ],
+      "esmaValue": "25/11/2025, a year before the authorisation date in the same row (25/11/2026)",
+      "ourValue": "25/11/2026",
+      "evidence": [
+        {
+          "label": "The authorisation date in the same row: 25/11/2026, same day and month"
+        },
+        {
+          "label": "ESMA's file of 20 November 2026, archived in our data repository, which does not list the bank yet",
+          "url": "https://github.com/CASP-Tracker/mica-register-data/blob/bb04662f269073ec35338858fdb97cf5c8903f70/source/CASPS.csv"
+        }
+      ],
+      "foundOn": "2026-11-28",
+      "inSourceSince": "2026-11-28",
+      "publicSince": {
+        "date": "2026-11-28",
+        "commit": "7e4a0a6",
+        "url": "https://github.com/CASP-Tracker/mica-register-data/commit/7e4a0a6"
+      },
+      "esmaFixed": null,
+      "override": "DATE_FIX_BY_LEI in scripts/clean-data.mjs",
+      "check": {
+        "file": "CASPS",
+        "where": {
+          "col": 3,
+          "re": "^529900TW43QJ0F6TWD45$"
+        },
+        "test": {
+          "col": 14,
+          "re": "^25/11/2025$"
+        }
+      },
+      "count": 1,
+      "status": "open",
       "aheadOfEsma": false,
       "leadDays": null
     },
