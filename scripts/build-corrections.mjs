@@ -195,6 +195,7 @@ const explained = new Set(Object.keys(curated.notCorrections || {}));
 const overrides = [
   ["clean-data.mjs", "NAME_BY_LEI"],
   ["clean-data.mjs", "WEBSITE_BY_LEI"],
+  ["clean-data.mjs", "WEBSITE_DROP_BY_LEI"],
   ["clean-data.mjs", "DATE_FIX_BY_LEI"],
   ["clean-data.mjs", "KEPT_ROWS_BY_LEI"],
   ["clean-token-issuers.mjs", "DISPLAY_BY_LEI"],

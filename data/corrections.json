@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-28T15:17:27.305Z",
-  "lastChanged": "2026-11-28",
+  "generatedAt": "2026-12-01T13:05:32.240Z",
+  "lastChanged": "2026-12-01",
   "about": "Defects CASP Tracker found in ESMA's MiCA register files, with the evidence, the date our fix became public in the data repository, and whether ESMA has since corrected its own file. `status` is recomputed against the current ESMA files on every build. `leadDays` is how long our fix was public before ESMA's file stopped carrying the defect, as a range between two of our downloads.",
   "kinds": {
     "corrected": "A value we publish differs from ESMA's file, backed by a second, named source.",
@@ -23,17 +23,17 @@
     "repository": "https://github.com/CASP-Tracker/mica-register-data"
   },
   "summary": {
-    "total": 23,
-    "corrected": 9,
+    "total": 24,
+    "corrected": 10,
     "repaired": 7,
     "flagged": 7,
-    "open": 14,
+    "open": 15,
     "fixedByEsma": 9,
     "fixedByUsFirst": 5,
     "leadDaysMin": 4,
     "leadDaysMax": 102
   },
-  "count": 23,
+  "count": 24,
   "items": [
     {
       "id": "ari10-lei",
@@ -468,6 +468,47 @@
         }
       },
       "count": 2,
+      "status": "open",
+      "aheadOfEsma": false,
+      "leadDays": null
+    },
+    {
+      "id": "vs-digital-placeholder-website",
+      "kind": "corrected",
+      "title": "Placeholder link filed as a website",
+      "register": "CASPS",
+      "field": "Website",
+      "entities": [
+        "VS Digital Europe Ltd."
+      ],
+      "leis": [
+        "984500G55775959B9C37"
+      ],
+      "esmaValue": "https://www.figma.com/design/mQlpK97GfMFNAlXToGX4oq/VSC-Landing?node-id=0-1&t=OZ977XpGYqyBbDWr-1 (a design file, not a website)",
+      "ourValue": "No website (the directory shows \"n/a\")",
+      "evidence": [
+        {
+          "label": "ESMA's own comment in the same row: \"This is a dummy website link. The official link will be provided at a later date.\""
+        },
+        {
+          "label": "The address is a design-file link on figma.com (path /design/.../VSC-Landing), not a site of the firm"
+        }
+      ],
+      "foundOn": "2026-12-01",
+      "inSourceSince": "2026-10-01",
+      "publicSince": {
+        "date": "2026-12-01",
+        "commit": "9b98ea6",
+        "url": "https://github.com/CASP-Tracker/mica-register-data/commit/9b98ea6"
+      },
+      "esmaFixed": null,
+      "override": "WEBSITE_DROP_BY_LEI in scripts/clean-data.mjs",
+      "note": "In ESMA's file since 1 October 2026. We caught it on 1 December. We publish no address until ESMA or a public register gives one.",
+      "check": {
+        "file": "CASPS",
+        "contains": "figma.com/design/mQlpK97GfMFNAlXToGX4oq"
+      },
+      "count": 1,
       "status": "open",
       "aheadOfEsma": false,
       "leadDays": null

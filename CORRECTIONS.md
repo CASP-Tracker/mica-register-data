@@ -8,11 +8,11 @@ How to read it:
 - **Repaired**: A format defect we read correctly without changing any fact.
 - **Flagged**: A defect we report but do not change.
 - An ESMA file is dated by the day we downloaded it. "Fixed by ESMA between A and B" means our download of A still had the defect and our download of B no longer did. Our own fixes link to the commit of this repository in which they first appeared.
-- The status column is recomputed against ESMA's current files on every build, last on 2026-11-28. A fix that ESMA has made redundant switches itself off in the cleaning code, so we never overwrite a later, correct value.
+- The status column is recomputed against ESMA's current files on every build, last on 2026-12-01. A fix that ESMA has made redundant switches itself off in the cleaning code, so we never overwrite a later, correct value.
 
 ## Summary
 
-23 defects logged: 9 corrected, 7 repaired, 7 flagged. ESMA has since corrected 9 of them in its own file. In 5 cases our fix was public before ESMA fixed its file, between 4 and 102 days earlier.
+24 defects logged: 10 corrected, 7 repaired, 7 flagged. ESMA has since corrected 9 of them in its own file. In 5 cases our fix was public before ESMA fixed its file, between 4 and 102 days earlier.
 
 ## Fixed in our data before ESMA fixed its file
 
@@ -39,6 +39,7 @@ A value we publish differs from ESMA's file, backed by a second, named source.
 | Volksbank Raiffeisenbank Oberbayern Südost eG | Website | www-vrbank-obb-so.de (dashes instead of dots, does not resolve) | https://www.vrbank-obb-so.de | [The bank's own website, checked 3 August 2026](https://www.vrbank-obb-so.de) | 2026-08-03 | 2026-08-05 ([442d9ce](https://github.com/CASP-Tracker/mica-register-data/commit/442d9ce)) | Still in ESMA's file |
 | Volksbank Raiffeisenbank Dachau eG | Website | www.voba-raiba-dachau.de (refuses HTTPS, over plain HTTP it only redirects to vr-dachau.de) | https://www.vr-dachau.de | [Redirect target, whose page title names the bank, checked 11 September 2026](https://www.vr-dachau.de) | 2026-09-11 | 2026-09-11 ([7308035](https://github.com/CASP-Tracker/mica-register-data/commit/7308035)) | Still in ESMA's file |
 | N26 Bank SE, Commerzbank AG | Website | No usable web address in either website column | https://n26.com and https://www.commerzbank.com | The banks' official websites | before 2026-07-20 | 2026-07-20 ([e91762b](https://github.com/CASP-Tracker/mica-register-data/commit/e91762b)) | Still in ESMA's file |
+| VS Digital Europe Ltd. | Website | https://www.figma.com/design/mQlpK97GfMFNAlXToGX4oq/VSC-Landing?node-id=0-1&t=OZ977XpGYqyBbDWr-1 (a design file, not a website) | No website (the directory shows "n/a")<br>In ESMA's file since 1 October 2026. We caught it on 1 December. We publish no address until ESMA or a public register gives one. | ESMA's own comment in the same row: "This is a dummy website link. The official link will be provided at a later date."<br>The address is a design-file link on figma.com (path /design/.../VSC-Landing), not a site of the firm | 2026-12-01 | 2026-12-01 ([9b98ea6](https://github.com/CASP-Tracker/mica-register-data/commit/9b98ea6)) | Still in ESMA's file |
 
 ## Repaired
 
