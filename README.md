@@ -1,9 +1,15 @@
-# ESMA MiCA register data
+# CASP Tracker - ESMA MiCA register data
+
+**Search the MiCA license list in your browser: <https://casptracker.eu>**
+
+[CASP Tracker](https://casptracker.eu) is a free, independent search tool for the EU's MiCA license list (the ESMA CASP register): type the name or website of a crypto exchange and see its licence, regulator and authorisation date. This repository holds the open data behind it.
+
+On the site: [MiCA license list](https://casptracker.eu) · [crypto exchanges with a MiCA license (TOP 100)](https://casptracker.eu/top-cryptocurrency-exchanges/) · [ESMA crypto warning list](https://casptracker.eu/esma-crypto-warning-list/) · [MiCA stablecoins (EMT)](https://casptracker.eu/e-money-token-list-under-mica/) · [licences by country](https://casptracker.eu/crypto-license-in-europe-by-country/) · [methodology](https://casptracker.eu/about/#methodology)
 
 Cleaned, machine-readable datasets from the European Securities and Markets Authority (ESMA) interim registers under the EU's **MiCA** regulation (Markets in Crypto-Assets, Regulation (EU) 2023/1114). Maintained by [CASP Tracker](https://casptracker.eu), a searchable directory of MiCA-licensed crypto-asset service providers.
 
 - Last verified against the live ESMA source: **2026-11-28**
-- Newest record date inside the CASP register: **2026-11-24**
+- Newest record date inside the CASP register: **2026-11-25**
 
 ## Datasets
 
