@@ -129,6 +129,23 @@ const WEBSITE_BY_LEI = {
   "391200TWGO2RBL7WG010": "https://www.vr-dachau.de", // Volksbank Raiffeisenbank Dachau eG
 };
 
+// Placeholder links a regulator filed in the website column instead of a website. Keyed by
+// LEI, the value is a fragment of the placeholder exactly as ESMA prints it, so an entry
+// applies ONLY while ESMA's row still carries that link and goes inert the day a real
+// address replaces it (the end of `npm run data` then prints a `!!` line: record esmaFixed
+// in source-corrections.json). The provider is published with NO website (the directory
+// shows "n/a" and no "official site" box), never with a guessed address.
+//   VS Digital Europe Ltd. (MFSA): the link is a figma.com design-file address, and ESMA's own
+//   comment in the same row reads "This is a dummy website link. The official link will be
+//   provided at a later date." In ESMA's file since our download of 2026-10-01, found
+//   2026-12-01. No public source gives a real address (GLEIF carries none, the MFSA
+//   register answers a script with a bot check).
+const WEBSITE_DROP_BY_LEI = {
+  "984500G55775959B9C37": "figma.com/design/mQlpK97GfMFNAlXToGX4oq", // VS Digital Europe Ltd.
+};
+const websiteDropsApplied = [];
+const websiteDropsInert = [];
+
 // Override the display name when the source commercial-name field is a junk list
 // of brands/domains rather than a single brand. Keyed by LEI.
 const NAME_BY_LEI = {
@@ -525,6 +542,14 @@ function normalizeWebsite(primary, secondary, lei) {
   // A manually-verified override always wins (handles both "no usable URL" and
   // "URL is a resolvable-looking but wrong domain" cases); otherwise fall back
   // to the real URL from the primary website column, then the platform column.
+  const placeholder = WEBSITE_DROP_BY_LEI[lei];
+  if (placeholder) {
+    if (`${primary || ""} ${secondary || ""}`.includes(placeholder)) {
+      websiteDropsApplied.push(lei);
+      return { display: "", href: "" };
+    }
+    websiteDropsInert.push(lei);
+  }
   let href = WEBSITE_BY_LEI[lei] || pickUrl(primary, secondary) || "";
   if (!href) return { display: "", href: "" };
   const display = href.replace(/^https?:\/\//i, "").replace(/\/+$/, "");
@@ -737,6 +762,12 @@ if (dateFixesApplied.length) {
   console.log(`Source date typos corrected (DATE_FIX_BY_LEI): ${dateFixesApplied.length}`);
   for (const f of dateFixesApplied) console.log(`   ${f}`);
 }
+if (websiteDropsApplied.length) {
+  console.log(`Placeholder website links left out (WEBSITE_DROP_BY_LEI): ${websiteDropsApplied.length}`);
+  for (const l of websiteDropsApplied) console.log(`   LEI ${l}: published with no website while ESMA prints the placeholder`);
+}
+for (const l of websiteDropsInert)
+  console.log(`!! WEBSITE_DROP_BY_LEI: ESMA no longer prints the placeholder link of LEI ${l}, the entry is inert. Record esmaFixed in source-corrections.json.`);
 if (keptByRow.size) {
   console.log(`Rows kept although ESMA's current file no longer prints them (KEPT_ROWS_BY_LEI): ${keptByRow.size}`);
   for (const k of keptByRow.values())
