@@ -8,14 +8,14 @@ On the site: [MiCA license list](https://casptracker.eu) · [crypto exchanges wi
 
 Cleaned, machine-readable datasets from the European Securities and Markets Authority (ESMA) interim registers under the EU's **MiCA** regulation (Markets in Crypto-Assets, Regulation (EU) 2023/1114). Maintained by [CASP Tracker](https://casptracker.eu), a searchable directory of MiCA-licensed crypto-asset service providers.
 
-- Last verified against the live ESMA source: **2026-12-01**
-- Newest record date inside the CASP register: **2026-11-25**
+- Last verified against the live ESMA source: **2026-12-04**
+- Newest record date inside the CASP register: **2026-12-03**
 
 ## Datasets
 
 | File | Register | Entries | Description |
 |---|---|---|---|
-| [`data/casps.json`](data/casps.json) | Authorised CASPs | **412** | Crypto-asset service providers holding a MiCA (CASP) authorisation |
+| [`data/casps.json`](data/casps.json) | Authorised CASPs | **420** | Crypto-asset service providers holding a MiCA (CASP) authorisation |
 | [`data/ncasps.json`](data/ncasps.json) | NCASP warning list | **218** | Non-compliant entities flagged by national regulators |
 | [`data/emts.json`](data/emts.json) | EMT issuers | **26** issuers (51 white papers) | E-money token (stablecoin) issuers under MiCA Title IV |
 | [`data/arts.json`](data/arts.json) | ART issuers | **0** | Asset-referenced token issuers under MiCA Title III (the register has been empty since launch) |
