@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T17:14:32.765Z",
-  "lastChanged": "2026-12-01",
+  "generatedAt": "2026-12-11T07:50:44.352Z",
+  "lastChanged": "2026-12-11",
   "about": "Defects CASP Tracker found in ESMA's MiCA register files, with the evidence, the date our fix became public in the data repository, and whether ESMA has since corrected its own file. `status` is recomputed against the current ESMA files on every build. `leadDays` is how long our fix was public before ESMA's file stopped carrying the defect, as a range between two of our downloads.",
   "kinds": {
     "corrected": "A value we publish differs from ESMA's file, backed by a second, named source.",
@@ -863,7 +863,6 @@
         "FINTECH PAYMENTS PSC S.L.",
         "Ramp Swaps (Ireland) Limited",
         "B2C2 Europe Sarl",
-        "Zap (Strike) Europe Limited",
         "EU Internet Ventures B.V."
       ],
       "leis": [
@@ -875,7 +874,6 @@
         "549300746K71T6YJCV41",
         "89450036UW3ID72T1M84.",
         "969500OA6NVZB5BXAB29",
-        "984500457TABOA3BZ224",
         "69940000HAL9ODW3IMO22"
       ],
       "esmaValue": "LEIs that fail the ISO 17442 check digits (wrong length, a trailing full stop or wrong check digits)",
@@ -893,7 +891,7 @@
         "file": "CASPS",
         "special": "invalidLei"
       },
-      "count": 10,
+      "count": 9,
       "status": "open",
       "aheadOfEsma": false,
       "leadDays": null

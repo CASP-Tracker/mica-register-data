@@ -8,7 +8,7 @@ How to read it:
 - **Repaired**: A format defect we read correctly without changing any fact.
 - **Flagged**: A defect we report but do not change.
 - An ESMA file is dated by the day we downloaded it. "Fixed by ESMA between A and B" means our download of A still had the defect and our download of B no longer did. Our own fixes link to the commit of this repository in which they first appeared.
-- The status column is recomputed against ESMA's current files on every build, last on 2026-12-04. A fix that ESMA has made redundant switches itself off in the cleaning code, so we never overwrite a later, correct value.
+- The status column is recomputed against ESMA's current files on every build, last on 2026-12-11. A fix that ESMA has made redundant switches itself off in the cleaning code, so we never overwrite a later, correct value.
 
 ## Summary
 
@@ -61,7 +61,7 @@ A defect we report but do not change.
 
 | Provider | Field | ESMA's file | Our data | Evidence | Found | Our fix public since | ESMA status |
 |---|---|---|---|---|---|---|---|
-| OSL EU GmbH, Noemon Finance Ltd, Raiffeisenbank Falkenstein-Wörth, Volksbank Sauerland eG, PROSEGUR CUSTODIA DE ACTIVOS DIGITALES S.L.U., FINTECH PAYMENTS PSC S.L. and 4 more | LEI | LEIs that fail the ISO 17442 check digits (wrong length, a trailing full stop or wrong check digits) | Shown as ESMA prints them. A LEI is corrected only when GLEIF confirms the right value, which so far happened once (Ari10). | ISO 17442 check digits (ISO 7064 MOD 97-10), which anyone can recompute | 2026-08-12 | - | Still in ESMA's file |
+| OSL EU GmbH, Noemon Finance Ltd, Raiffeisenbank Falkenstein-Wörth, Volksbank Sauerland eG, PROSEGUR CUSTODIA DE ACTIVOS DIGITALES S.L.U., FINTECH PAYMENTS PSC S.L. and 3 more | LEI | LEIs that fail the ISO 17442 check digits (wrong length, a trailing full stop or wrong check digits) | Shown as ESMA prints them. A LEI is corrected only when GLEIF confirms the right value, which so far happened once (Ari10). | ISO 17442 check digits (ISO 7064 MOD 97-10), which anyone can recompute | 2026-08-12 | - | Still in ESMA's file |
 | Bitpanda GmbH | LEI | 5493007WZ7IFULIL8G21, which GLEIF shows as RETIRED (entity inactive) | ESMA's LEI is kept. The company register number comes from the successor LEI 98450086582EV2FFC109. | [GLEIF record, checked 12 November 2026](https://search.gleif.org/#/record/5493007WZ7IFULIL8G21) | 2026-08-12 | - | Still in ESMA's file |
 | APLO SAS, FLOWDESK EUROPE SAS | LEI | APLO SAS listed under FLOWDESK EUROPE SAS's LEI | Kept as two separate entries, with APLO's own AMF number (A2026-023) and company register number attached by hand<br>Our data kept ESMA's LEI until ESMA corrected the row, so this is not counted as a fix ahead of ESMA. APLO's own numbers were public from 12 August 2026 (commit 5937641). | [GLEIF and the AMF register list APLO SAS under its own LEI 969500YKHZ31GZ7AAU02](https://search.gleif.org/#/record/969500YKHZ31GZ7AAU02) | 2026-08-12 | - | Fixed by ESMA between 2026-09-11 and 2026-09-17 ([e3ae2c6](https://github.com/CASP-Tracker/mica-register-data/commit/e3ae2c6)) |
 | 360 Treasury Systems AG | Commercial name | flatexDEGIRO Bank AG, another company's name, so the register showed two flatexDEGIRO entries | Shown as ESMA printed it and flagged, no name override | [GLEIF record of this LEI: 360 Treasury Systems AG](https://search.gleif.org/#/record/529900P0204W9HA8JP36) | 2026-07-08 | - | Fixed by ESMA between 2026-08-18 and 2026-08-22 ([3b625b1](https://github.com/CASP-Tracker/mica-register-data/commit/3b625b1)) |
